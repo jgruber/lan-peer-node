@@ -14,7 +14,8 @@
     ".": "./server/index.js",
     "./server": "./server/index.js",
     "./browser/lan-peer-board.js": "./browser/lan-peer-board.js",
-    "./browser/lan-peer-player.js": "./browser/lan-peer-player.js"
+    "./browser/lan-peer-player.js": "./browser/lan-peer-player.js",
+    "./package.json": "./package.json"
   },
   "scripts": {
     "smoke": "node test/smoke.js"
