@@ -1,0 +1,25 @@
+{
+  "name": "lan-peer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Opinionated Socket.IO + WebRTC layer that lets a LAN peer (e.g. the big-screen display) be the authoritative race judge for latency-sensitive events, with graceful per-player fallback to the Socket.IO server.",
+  "license": "MIT",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "files": [
+    "server",
+    "browser"
+  ],
+  "exports": {
+    ".": "./server/index.js",
+    "./server": "./server/index.js",
+    "./browser/lan-peer-board.js": "./browser/lan-peer-board.js",
+    "./browser/lan-peer-player.js": "./browser/lan-peer-player.js"
+  },
+  "scripts": {
+    "smoke": "node test/smoke.js"
+  },
+  "peerDependencies": {
+    "socket.io": ">=4"
+  }
+}
