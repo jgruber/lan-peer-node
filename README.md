@@ -1,10 +1,15 @@
-# lan-peer
+# lan-peer-node
 
-A tiny Socket.IO + WebRTC layer that lets a LAN-local peer (typically the
-big-screen display of a game) act as the authoritative judge of
-latency-sensitive events (buzz-in races, "first correct guess" windows),
-with graceful per-player fallback to the Socket.IO server when a WebRTC
-data channel can't be established.
+The Node implementation of `lan-peer`: a tiny Socket.IO + WebRTC layer
+that lets a LAN-local peer (typically the big-screen display of a game)
+act as the authoritative judge of latency-sensitive events (buzz-in
+races, "first correct guess" windows), with graceful per-player
+fallback to the Socket.IO server when a WebRTC data channel can't be
+established.
+
+The protocol is implementation-agnostic — a future `lan-peer-python`
+sibling can serve the same browser JS at the same URL (`/lan-peer/…`)
+so a Python game picks up fairness without porting.
 
 This is a private workspace package. No npm, no community support,
 no stability guarantees.

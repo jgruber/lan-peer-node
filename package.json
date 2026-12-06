@@ -1,5 +1,5 @@
 {
-  "name": "lan-peer",
+  "name": "lan-peer-node",
   "version": "0.1.0",
   "private": true,
   "description": "Opinionated Socket.IO + WebRTC layer that lets a LAN peer (e.g. the big-screen display) be the authoritative race judge for latency-sensitive events, with graceful per-player fallback to the Socket.IO server.",
